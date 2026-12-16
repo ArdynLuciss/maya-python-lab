@@ -30,7 +30,7 @@ how to use loops to generate multiple instances using loops in this code I used
 - for i in range (10): 
 
 
-to generate 10 instances called ' i ' 
+to generate 10 instances called
 
 For my code to work, I added the mesh that I need to use in this example 
 - cmds.polySphere <-- create new mesh (3Dsphere) 
